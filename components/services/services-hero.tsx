@@ -51,13 +51,13 @@ export default function ServicesHero() {
       <div className="relative max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-20 text-center">
         <div className={`aos-fade-up ${isVisible ? 'aos-animate' : ''}`}>
           <h1 className="text-5xl lg:text-6xl font-bold text-foreground mb-6">
-            UK Import Clearance Service{" "}
+            Courier Import Clearance{" "}
             <span className="text-primary">
-              at Heathrow CFL
+              at London Heathrow
             </span>
           </h1>
           <p className="text-xl text-foreground/80 leading-relaxed max-w-4xl mx-auto mb-8">
-            Professional UK customs broker for air courier shipments at Heathrow CFL. Expert HS code classification and duty optimisation to minimize costs and ensure fast, hassle-free customs clearance.
+            Akrolink Solutions Limited is an independent UK customs broker for air courier imports. We check your shipment documents, classify your goods and submit import declarations on your behalf. We also explain the customs duty and import VAT that apply so you can plan for those costs.
           </p>
 
           {/* Service highlights */}
@@ -74,8 +74,8 @@ export default function ServicesHero() {
               <div className="w-12 h-12 bg-accent/10 rounded-lg flex items-center justify-center mx-auto mb-4">
                 <span className="text-2xl">⚡</span>
               </div>
-              <h3 className="text-lg font-semibold text-foreground mb-2">Fast Clearance</h3>
-              <p className="text-sm text-foreground/70">Quick processing through CFL facilities</p>
+              <h3 className="text-lg font-semibold text-foreground mb-2">Prompt Import Filing</h3>
+              <p className="text-sm text-foreground/70">We submit your UK courier import declaration once your shipment documents are complete.</p>
             </div>
 
             <div className="bg-background/80 backdrop-blur-md rounded-xl p-6 border border-border/50 shadow-lg hover:shadow-xl transition-all duration-300">

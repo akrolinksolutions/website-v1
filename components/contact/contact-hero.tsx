@@ -57,8 +57,8 @@ export default function ContactHero() {
             </span>
           </h1>
           <p className="text-xl text-foreground/80 leading-relaxed max-w-4xl mx-auto mb-8">
-            Have questions about our UK customs broker services at Heathrow CFL? We'd love to hear from you.
-            Contact us today for a free consultation and let us help streamline your UK import clearance process.
+            Need help with a courier import at London Heathrow? Tell us what you’re importing and when it’s due to arrive.
+            Our team can explain which documents you’ll need and provide a clearance quote as part of a free consultation.
           </p>
 
           {/* Contact highlights */}

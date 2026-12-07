@@ -1,7 +1,6 @@
 import type { Metadata } from "next"
 import ServicesHero from "@/components/services/services-hero"
 import ServicesList from "@/components/services/services-list"
-import ProcessSection from "@/components/services/process-section"
 import BenefitsSection from "@/components/services/benefits-section"
 
 export const metadata: Metadata = {
@@ -44,7 +43,6 @@ export default function Services() {
     <main className="pt-16">
       <ServicesHero />
       <ServicesList />
-      <ProcessSection />
       <BenefitsSection />
     </main>
   )

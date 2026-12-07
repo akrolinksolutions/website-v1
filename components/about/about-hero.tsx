@@ -60,10 +60,10 @@ export default function AboutHero() {
             </span>
           </h1>
           <p className="text-xl text-foreground/80 leading-relaxed max-w-4xl mx-auto mb-8">
-            We specialize in UK customs broker services for air courier shipments arriving at Heathrow Airport, processed through Courier
-            Facility Limited (CFL). As a dedicated UK customs broker, we handle
-            every step of the import clearance process with expert knowledge
-            of UK customs regulations, import duty structures, and HS code classification for duty optimisation.
+            Akrolink Solutions Limited is an independent UK customs broker specializing in air courier imports arriving at
+            London Heathrow Airport. We work with courier companies, freight forwarders and consolidators. Building on our
+            import clearance service, we are introducing courier export clearance and local UK transport for collections
+            before export and deliveries after import release.
           </p>
 
           {/* Key highlights */}
@@ -73,10 +73,10 @@ export default function AboutHero() {
                 <span className="text-2xl">🏢</span>
               </div>
               <h3 className="text-lg font-semibold text-foreground mb-2">
-                UK Customs Broker Expertise
+                UK Courier Import Specialists
               </h3>
               <p className="text-sm text-foreground/70">
-                Years of specialized experience in CFL customs clearance at Heathrow
+                Our team has years of experience preparing and submitting UK import declarations for air courier shipments arriving at London Heathrow.
               </p>
             </div>
 

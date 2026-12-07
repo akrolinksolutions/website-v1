@@ -148,7 +148,7 @@ export default function SchemaMarkup() {
         name: "How long does customs clearance take at Heathrow?",
         acceptedAnswer: {
           "@type": "Answer",
-          text: "Our CFL customs clearance services typically process shipments within 24-48 hours, depending on the complexity of the goods and documentation requirements.",
+          text: "Our CFL customs clearance services clear shipments in an average of 1 hour, depending on the complexity of the goods and documentation requirements.",
         },
       },
       {

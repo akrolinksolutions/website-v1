@@ -68,13 +68,13 @@ export default function HeroSection() {
           </h1>
 
           <p className="text-2xl md:text-3xl font-semibold text-foreground/90 mb-4">
-            Fast customs clearance at Heathrow Airport with duty optimisation built in.
+            Fast customs clearance at Heathrow Airport with duty optimization built in.
           </p>
 
           <p className="text-xl text-foreground/80 mb-8 leading-relaxed max-w-3xl mx-auto">
-            Leading UK customs broker for air courier shipments at Heathrow Airport through
-            Courier Facility Limited (CFL). We streamline every step from customs declaration to UK Border Force coordination,
-            ensuring your courier shipments clear customs quickly, cost-effectively, and with complete peace of mind.
+            Akrolink Solutions is an independent UK customs broker specializing in import clearance for air courier
+            shipments arriving at London Heathrow Airport. Our dedicated clearance team checks your shipment documents,
+            submits import declarations on your behalf and keeps you updated from pre-alert to release.
           </p>
 
           {/* Inline CTA Panel (from former CTASection) */}

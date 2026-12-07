@@ -74,14 +74,14 @@ export default function BlogPost() {
 
         <div className="prose prose-lg max-w-none">
           <p className="text-xl text-foreground/90 font-medium mb-6">
-            Clearing courier shipments at Heathrow Airport can be complex without the right knowledge. This comprehensive guide will walk you through the entire UK courier customs clearance process, from CDS customs declarations to UK Border Force coordination.
+            This guide explains how UK import clearance works for courier shipments arriving at London Heathrow. It covers the documents you’ll need, how your broker submits an import declaration through the Customs Declaration Service (CDS), what to expect if customs checks your shipment and how to arrange collection after release.
           </p>
 
           <h2 className="text-3xl font-bold text-foreground mt-12 mb-6">
-            Understanding CFL Customs Clearance at Heathrow
+            How Courier Import Clearance Works at Heathrow
           </h2>
           <p>
-            Courier Facility Limited (CFL) is the primary processing facility for air courier shipments at Heathrow Airport. When your courier shipment arrives, it goes through CFL for customs clearance before final delivery.
+            For courier shipments arriving at London Heathrow, your appointed customs broker uses the invoice and air waybill details to prepare and submit your UK import declaration. A courier handler receives the goods at the airport. Once customs release is confirmed, your courier can arrange collection and onward delivery.
           </p>
 
           <div className="bg-accent/10 border-l-4 border-accent p-6 my-8">
@@ -90,7 +90,7 @@ export default function BlogPost() {
               <div>
                 <h3 className="font-bold text-foreground mb-2">Quick Fact</h3>
                 <p className="text-foreground/80">
-                  Most air courier shipments at Heathrow go through CFL (Courier Facility Limited), requiring proper customs declarations and documentation for UK import clearance.
+                  Your customs broker can start preparing your UK import declaration before your courier shipment lands at Heathrow. Sending your invoice and air waybill details in advance gives your broker time to flag any missing information.
                 </p>
               </div>
             </div>
@@ -135,9 +135,9 @@ export default function BlogPost() {
                   3
                 </div>
                 <div>
-                  <h3 className="text-xl font-bold text-foreground mb-2">UK Border Force Coordination</h3>
+                  <h3 className="text-xl font-bold text-foreground mb-2">Customs Checks and Release</h3>
                   <p>
-                    UK Border Force reviews your customs declaration and may inspect the shipment. If everything is in order, they authorize release from CFL.
+                    Customs officials may review your declaration, request supporting documents or inspect your shipment. Your broker can submit the requested paperwork on your behalf and let you know when customs confirms release.
                   </p>
                 </div>
               </div>
@@ -163,9 +163,9 @@ export default function BlogPost() {
                   5
                 </div>
                 <div>
-                  <h3 className="text-xl font-bold text-foreground mb-2">Release from CFL</h3>
+                  <h3 className="text-xl font-bold text-foreground mb-2">Collection and Onward Delivery</h3>
                   <p>
-                    Once customs clearance is complete, your courier shipment is released from CFL Heathrow and forwarded to the delivery address.
+                    Once customs confirms release, your courier can arrange collection from the courier handler at Heathrow and delivery to the recipient.
                   </p>
                 </div>
               </div>
@@ -212,16 +212,16 @@ export default function BlogPost() {
             </div>
             <div className="bg-accent/10 border border-accent rounded-lg p-6">
               <CheckCircle className="text-accent mb-3" size={28} />
-              <h3 className="font-bold text-foreground mb-2">Fast CFL Clearance</h3>
+              <h3 className="font-bold text-foreground mb-2">Pre-Arrival Document Checks</h3>
               <p className="text-foreground/80">
-                Experienced customs brokers at Heathrow can expedite the clearance process, reducing delays and storage costs at CFL.
+                Your broker can review your invoice and air waybill details before your shipment arrives at Heathrow. This gives you time to correct paperwork errors that could delay collection and lead to extra storage charges.
               </p>
             </div>
             <div className="bg-accent/10 border border-accent rounded-lg p-6">
               <CheckCircle className="text-accent mb-3" size={28} />
-              <h3 className="font-bold text-foreground mb-2">UK Border Force Liaison</h3>
+              <h3 className="font-bold text-foreground mb-2">Support During Customs Checks</h3>
               <p className="text-foreground/80">
-                Direct coordination with UK Border Force ensures smooth handling of inspections and documentation requirements.
+                If customs requests documents during a shipment check, your broker can explain what’s needed, submit the paperwork on your behalf and pass on updates as they become available.
               </p>
             </div>
             <div className="bg-accent/10 border border-accent rounded-lg p-6">
@@ -237,22 +237,22 @@ export default function BlogPost() {
             How Akrolink Solutions Can Help
           </h2>
           <p>
-            As a specialized UK customs broker for air courier shipments at Heathrow CFL, Akrolink Solutions offers:
+            Akrolink Solutions is an independent UK customs broker specializing in air courier imports arriving at London Heathrow. We support courier companies and freight forwarders with both low- and high-value consignments.
           </p>
           <ul className="list-disc list-inside space-y-2 my-6">
-            <li>Complete CDS customs declaration services for UK courier imports</li>
-            <li>Expert HS code classification with duty optimization</li>
-            <li>Direct UK Border Force coordination at Heathrow CFL</li>
-            <li>Fast customs clearance services for air courier shipments</li>
-            <li>Comprehensive UK import clearance service for all courier shipments</li>
+            <li>Pre-arrival checks of invoices, manifests and house air waybill details.</li>
+            <li>Commodity classification and guidance on the import duty and VAT applicable to your goods.</li>
+            <li>Import declarations prepared and submitted on your behalf through the Customs Declaration Service (CDS).</li>
+            <li>Customs query support to explain document requests and submit the supporting paperwork.</li>
+            <li>Shipment updates to keep you informed and let you know when customs confirms release.</li>
           </ul>
 
           <div className="bg-primary/10 border border-primary rounded-lg p-8 my-12 text-center">
             <h3 className="text-2xl font-bold text-foreground mb-4">
-              Need Help with Your Courier Shipment?
+              Need Help Clearing a Courier Shipment at Heathrow?
             </h3>
             <p className="text-lg text-foreground/80 mb-6">
-              Get expert assistance with your UK courier import clearance at Heathrow CFL. Our UK customs broker team handles everything from CDS declarations to UK Border Force coordination.
+              Tell us what you’re importing and when your shipment is due at London Heathrow. We’ll provide a clearance quote. Once you appoint us, our team will check your documents, submit your UK import declaration and keep you updated on your shipment.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <Link

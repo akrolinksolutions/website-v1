@@ -6,9 +6,9 @@ import { useEffect, useState } from "react";
 const reasons = [
   {
     icon: Zap,
-    title: "CFL Customs Clearance Specialist Heathrow",
+    title: "Specialist Courier Import Clearance at Heathrow",
     description:
-      "Dedicated expertise in CFL customs clearance at Heathrow with technology-enabled processes for fast, accurate processing of air courier shipments.",
+      "We handle UK import declarations for low- and high-value courier consignments arriving at London Heathrow. We check goods descriptions, values and commodity codes before submitting your declarations electronically.",
   },
   {
     icon: TrendingUp,
@@ -18,15 +18,15 @@ const reasons = [
   },
   {
     icon: Shield,
-    title: "UK Customs Broker Experts",
+    title: "UK Customs and Tariff Expertise",
     description:
-      "In-depth knowledge of UK customs regulations, import duty structures, and commodity classification for seamless clearance of courier shipments at Heathrow.",
+      "Our brokers use the UK Trade Tariff to classify your goods and identify the applicable duty rate. We explain what import charges to expect and which documents you’ll need for your courier shipment arriving at Heathrow.",
   },
   {
     icon: Smile,
-    title: "Hassle-Free UK Import Clearance",
+    title: "UK Courier Import Clearance Support",
     description:
-      "We handle every step from CDS customs declaration to UK Border Force coordination, ensuring your courier shipments clear customs smoothly and at the lowest possible cost.",
+      "We check your paperwork and submit import declarations through the Customs Declaration Service (CDS) for courier shipments arriving at Heathrow. We flag missing details early to help avoid delays and unnecessary costs, and let you know when we receive confirmation of release.",
   },
 ];
 
@@ -45,9 +45,10 @@ export default function WhyChooseUs() {
             Why Choose Akrolink Solutions
           </h2>
           <p className="text-lg text-foreground/60 max-w-2xl mx-auto">
-            We combine CFL expertise, technology-enabled processes, and
-            experienced UK customs broker agents to deliver hassle-free customs clearance at
-            Heathrow for air courier shipments
+            Our dedicated team specializes in UK courier imports arriving at London Heathrow. We check
+            house air waybill details against your electronic manifest and flag discrepancies before
+            submitting your declarations, so you know which consignments need attention and what
+            information to provide.
           </p>
         </div>
 

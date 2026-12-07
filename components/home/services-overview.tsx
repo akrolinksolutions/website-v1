@@ -19,9 +19,9 @@ const services = [
   },
   {
     icon: Users,
-    title: "UK Border Force Clearance Services",
+    title: "Customs Queries and Shipment Updates",
     description:
-      "We liaise directly with UK Border Force & CFL at Heathrow to manage inspections, release and paperwork — so your courier shipment clears quickly.",
+      "If customs requests more information about your courier shipment at Heathrow, we explain what’s needed and submit supporting documents on your behalf. We let you know when we receive confirmation of release.",
   },
   {
     icon: Ban,
@@ -115,8 +115,9 @@ export default function ServicesOverview() {
             className={`aos-fade-up ${isVisibleDiv ? "aos-animate" : ""
               } aos-delay-200 text-lg text-foreground/60 max-w-2xl mx-auto`}
           >
-            Specialized customs clearance services for CFL shipments at Heathrow
-            Airport, designed to minimize costs and maximize efficiency
+            We help courier companies and freight forwarders with UK imports arriving at London Heathrow
+            Airport. Our team checks manifests and commodity codes, flags missing paperwork and submits
+            import declarations on your behalf to help reduce avoidable delays and costs.
           </p>
         </div>
 

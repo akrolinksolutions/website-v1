@@ -20,7 +20,7 @@ export default function Footer() {
               <p className="text-primary-foreground/80 text-sm">Akrolink Solutions</p>
             </div>
             <p className="text-primary-foreground/80 text-sm">
-              Expert customs clearance and import documentation services for UK businesses.
+              Expert customs clearance services for UK businesses.
             </p>
           </div>
 

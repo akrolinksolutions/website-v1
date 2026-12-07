@@ -53,12 +53,12 @@ export default function MissionVision() {
               </h2>
             </div>
             <p className="text-foreground/70 leading-relaxed">
-              To deliver hassle-free customs clearance services for air courier
-              shipments at Heathrow Airport through CFL, ensuring shipments are
-              cleared quickly, accurately, and without complications. We go
-              beyond standard clearance by helping identify the most accurate
-              and cost-effective HS codes, minimizing import duties and taxes
-              wherever ethically possible.
+              To make it easier for courier companies and freight forwarders to
+              move shipments into and out of the UK through London Heathrow.
+              Building on our import clearance service, we are introducing
+              courier export clearance and local UK transport so clients can
+              coordinate customs declarations, collections and deliveries with
+              one team.
             </p>
           </div>
 
@@ -75,12 +75,11 @@ export default function MissionVision() {
               <h2 className="text-3xl font-bold text-foreground">Our Vision</h2>
             </div>
             <p className="text-foreground/70 leading-relaxed">
-              To become the leading CFL customs clearance specialist at Heathrow
-              Airport, recognized for our technology-enabled processes and
-              experienced agents who ensure every shipment is processed
-              efficiently. We aim to set new standards in reducing clearance
-              delays and unnecessary costs while maintaining the highest levels
-              of speed and precision in customs clearance.
+              To be the independent partner courier operators choose for customs
+              clearance and local transport. We want clients to know what
+              paperwork is needed, when their goods are ready to move and who is
+              handling the next step, from import release to local delivery or
+              from local collection to export handover.
             </p>
           </div>
         </div>

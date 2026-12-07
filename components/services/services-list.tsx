@@ -1,15 +1,15 @@
 "use client"
 
 import { useEffect, useRef, useState } from "react"
-import { Plane, FileText, Zap, Users, Package, Shield } from "lucide-react"
+import { Plane, FileText, Zap, Users, Shield } from "lucide-react"
 
 const services = [
   {
     icon: Plane,
-    title: "Customs Clearance Heathrow CFL",
+    title: "Courier Import Clearance at Heathrow",
     description:
-      "Professional customs clearance for air courier shipments arriving at Heathrow through CFL. We handle every step from customs declaration to UK Border Force coordination, ensuring quick and accurate clearance.",
-    features: ["CFL specialist", "Priority processing", "Heathrow expertise"],
+      "We check your manifest and air waybill details, then submit UK import declarations on your behalf for courier shipments arriving at London Heathrow. If a consignment needs further documents, we let you know which shipment is affected and what to provide.",
+    features: ["Independent UK customs broker", "Pre-arrival document checks", "Low- and high-value courier imports"],
   },
   {
     icon: FileText,
@@ -27,17 +27,10 @@ const services = [
   },
   {
     icon: Users,
-    title: "UK Border Force Clearance Services",
+    title: "Customs Queries and Document Support",
     description:
-      "Direct coordination with UK Border Force and CFL for seamless customs clearance. We handle all communications to ensure your courier shipments clear customs smoothly at Heathrow.",
-    features: ["Border Force liaison", "CFL coordination", "Quick resolution"],
-  },
-  {
-    icon: Package,
-    title: "UK Courier Import Clearance",
-    description:
-      "Specialized handling of UK courier import clearance through CFL at Heathrow. We understand the unique requirements of air courier customs clearance and ensure efficient processing.",
-    features: ["Courier expertise", "CFL processing", "Fast clearance"],
+      "If customs raises a query about your courier import at Heathrow, we explain what’s needed and submit your supporting documents on your behalf. We pass on any further requests and let you know when customs confirms release.",
+    features: ["Customs query guidance", "Document submission", "Release updates"],
   },
   {
     icon: Shield,
