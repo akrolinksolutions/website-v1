@@ -22,7 +22,7 @@ const _geistMono = Geist_Mono({
 
 export const metadata: Metadata = {
   title: {
-    default: "Fast Customs Clearance at Heathrow (CFL) | Akrolink Solutions – UK Customs Broker",
+    default: "Fast Courier Customs Clearance at Heathrow | Akrolink Solutions – UK Customs Broker",
     template: "%s | Akrolink Solutions"
   },
   description:
@@ -64,7 +64,7 @@ export const metadata: Metadata = {
     locale: 'en_GB',
     url: 'https://www.akrolinksolutions.com',
     siteName: 'Akrolink Solutions',
-    title: 'Fast Customs Clearance at Heathrow (CFL) | Akrolink Solutions – UK Customs Broker',
+    title: 'Fast Courier Customs Clearance at Heathrow | Akrolink Solutions – UK Customs Broker',
     description: 'Akrolink Solutions offers reliable customs clearance services for air courier shipments at Heathrow Airport. We handle all paperwork, HS code classification, and import duty optimisation.',
     images: [
       {
@@ -83,7 +83,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Fast Customs Clearance at Heathrow (CFL) | Akrolink Solutions – UK Customs Broker',
+    title: 'Fast Courier Customs Clearance at Heathrow | Akrolink Solutions – UK Customs Broker',
     description: 'Akrolink Solutions offers reliable customs clearance services for air courier shipments at Heathrow Airport. We handle all paperwork, HS code classification, and import duty optimisation.',
     images: ['/customs-clearance-logistics-warehouse-heathrow.jpg', '/logoWithBg.png'],
   },

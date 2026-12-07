@@ -4,7 +4,7 @@ import ServicesList from "@/components/services/services-list"
 import BenefitsSection from "@/components/services/benefits-section"
 
 export const metadata: Metadata = {
-  title: "UK Customs Broker Services - Heathrow CFL Clearance | Akrolink Solutions",
+  title: "UK Customs Broker Services - Heathrow Courier Clearance | Akrolink Solutions",
   description: "Professional UK import clearance service at Heathrow CFL. Expert customs broker for air courier shipments with HS code classification, duty optimisation, CDS declarations, and UK Border Force coordination.",
   keywords: [
     "customs broker Heathrow",
@@ -21,7 +21,7 @@ export const metadata: Metadata = {
     "customs declaration Heathrow airport"
   ],
   openGraph: {
-    title: "UK Customs Broker Services - Heathrow CFL Clearance | Akrolink Solutions",
+    title: "UK Customs Broker Services - Heathrow Courier Clearance | Akrolink Solutions",
     description: "Professional UK import clearance service at Heathrow CFL. Expert customs broker for air courier shipments with HS code classification and duty optimisation.",
     type: "website",
     images: [
