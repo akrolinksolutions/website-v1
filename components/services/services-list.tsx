@@ -16,7 +16,7 @@ const services = [
     title: "CDS Customs Declaration UK",
     description:
       "Preparation and submission of CDS customs declarations to HMRC with full compliance. Our team has in-depth knowledge of UK customs regulations and import duty structures for courier shipments.",
-    features: ["HMRC compliant", "CFL documentation", "Full compliance"],
+    features: ["HMRC compliant", "Courier documentation", "Full compliance"],
   },
   {
     icon: Zap,
@@ -36,7 +36,7 @@ const services = [
     icon: Shield,
     title: "Import Duty & VAT Guidance UK",
     description:
-      "Comprehensive duty, VAT, and compliance guidance for CFL shipments. We provide expert advice on UK customs regulations and help minimize costs while maintaining compliance.",
+      "Comprehensive duty, VAT, and compliance guidance for courier shipments. We provide expert advice on UK customs regulations and help minimize costs while maintaining compliance.",
     features: ["Expert guidance", "Cost minimization", "Regulatory compliance"],
   },
 ]
