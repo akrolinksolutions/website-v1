@@ -4,11 +4,11 @@ import { ArrowLeft, CheckCircle, AlertCircle } from "lucide-react"
 
 export const metadata: Metadata = {
   title: "How to Clear Courier Shipments at Heathrow - Complete Guide",
-  description: "Complete guide on how to clear courier shipments at Heathrow Airport. Learn about CFL customs clearance, CDS declarations, HS code classification, and UK Border Force requirements for courier shipments.",
+  description: "Complete guide on how to clear courier shipments at Heathrow Airport. Learn about courier customs clearance, CDS declarations, HS code classification, and UK Border Force requirements for courier shipments.",
   keywords: [
     "how to clear courier shipments at Heathrow",
     "courier customs clearance UK",
-    "CFL Heathrow customs clearance",
+    "Heathrow customs clearance",
     "UK courier import clearance",
     "customs clearance Heathrow",
     "courier parcel customs declaration UK",
@@ -17,7 +17,7 @@ export const metadata: Metadata = {
   ],
   openGraph: {
     title: "How to Clear Courier Shipments at Heathrow",
-    description: "Complete guide on how to clear courier shipments at Heathrow Airport with CFL customs clearance and CDS declarations.",
+    description: "Complete guide on how to clear courier shipments at Heathrow Airport with Courier customs clearance and CDS declarations.",
     type: "article",
   },
 }
@@ -27,7 +27,7 @@ export default function BlogPost() {
     "@context": "https://schema.org",
     "@type": "Article",
     "headline": "How to Clear Courier Shipments at Heathrow - Complete Guide",
-    "description": "Complete guide on how to clear courier shipments at Heathrow Airport. Learn about CFL customs clearance, CDS declarations, HS code classification, and UK Border Force requirements for courier shipments.",
+    "description": "Complete guide on how to clear courier shipments at Heathrow Airport. Learn about courier customs clearance, CDS declarations, HS code classification, and UK Border Force requirements for courier shipments.",
     "image": "https://www.akrolinksolutions.com/customs-clearance-logistics-warehouse-heathrow.jpg",
     "author": {
       "@type": "Organization",
