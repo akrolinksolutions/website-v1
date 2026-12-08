@@ -193,7 +193,7 @@ export default function ProcessSection() {
             Our Process
           </h2>
           <p className="text-lg text-foreground/60 max-w-3xl mx-auto leading-relaxed">
-            A specialized CFL customs clearance process designed for efficiency,
+            A specialized courier customs clearance process designed for efficiency,
             compliance, and cost optimization at Heathrow Airport
           </p>
         </div>
