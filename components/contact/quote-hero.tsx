@@ -56,7 +56,7 @@ export default function QuoteHero() {
           </h1>
           <p className="text-xl text-foreground/80 leading-relaxed max-w-4xl mx-auto mb-8">
             Ready to optimize your UK import clearance costs? Get a detailed quote for your courier shipment
-            processing at Heathrow CFL. Our expert UK customs broker team will provide accurate pricing and duty optimisation recommendations.
+            processing at Heathrow. Our expert UK customs broker team will provide accurate pricing and duty optimisation recommendations.
           </p>
 
           {/* Quote highlights */}
