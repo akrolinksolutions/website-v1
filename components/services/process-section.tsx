@@ -115,15 +115,15 @@ const TimelineStep = ({
 const steps = [
   {
     number: "01",
-    title: "CFL Shipment Arrival",
+    title: "Courier Shipment Arrival",
     description:
-      "Your air courier shipment arrives at Heathrow and is processed through CFL facility.",
+      "Your air courier shipment arrives at Heathrow and is processed through Courier facility.",
   },
   {
     number: "02",
     title: "Documentation Review",
     description:
-      "Our team reviews all shipment documentation and prepares necessary import declarations for CFL processing.",
+      "Our team reviews all shipment documentation and prepares necessary import declarations for Courier processing.",
   },
   {
     number: "03",
@@ -141,7 +141,7 @@ const steps = [
     number: "05",
     title: "UK Border Force Coordination",
     description:
-      "Coordinate with UK Border Force and CFL for expedited customs clearance at Heathrow Airport.",
+      "Coordinate with UK Border Force and Courier shed for expedited customs clearance at Heathrow Airport.",
   },
   {
     number: "06",
@@ -193,7 +193,7 @@ export default function ProcessSection() {
             Our Process
           </h2>
           <p className="text-lg text-foreground/60 max-w-3xl mx-auto leading-relaxed">
-            A specialized CFL customs clearance process designed for efficiency,
+            A specialized courier customs clearance process designed for efficiency,
             compliance, and cost optimization at Heathrow Airport
           </p>
         </div>
