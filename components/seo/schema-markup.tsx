@@ -5,7 +5,7 @@ export default function SchemaMarkup() {
     "@id": "https://www.akrolinksolutions.com/#organization",
     name: "Akrolink Solutions",
     description:
-      "Specialized customs clearance services for air courier shipments at Heathrow Airport through CFL",
+      "Specialized customs clearance services for air courier shipments at Heathrow Airport",
     url: "https://www.akrolinksolutions.com",
     telephone: "+44 2075693010",
     email: "info@akrolinksolutions.com",
@@ -40,15 +40,15 @@ export default function SchemaMarkup() {
     },
     hasOfferCatalog: {
       "@type": "OfferCatalog",
-      name: "CFL Customs Clearance Services",
+      name: "Courier Customs Clearance Services",
       itemListElement: [
         {
           "@type": "Offer",
           itemOffered: {
             "@type": "Service",
-            name: "CFL Customs Clearance",
+            name: "Courier Customs Clearance",
             description:
-              "Specialized customs clearance for air courier shipments at Heathrow through CFL",
+              "Specialized customs clearance for air courier shipments at Heathrow",
             provider: {
               "@type": "Organization",
               name: "Akrolink Solutions",
@@ -81,7 +81,7 @@ export default function SchemaMarkup() {
             "@type": "Service",
             name: "UK Border Force Coordination",
             description:
-              "Direct coordination with UK Border Force for seamless clearance",
+              "We coordinate on your behalf with UK Border Force for seamless clearance",
             provider: {
               "@type": "Organization",
               name: "Akrolink Solutions",
@@ -112,7 +112,7 @@ export default function SchemaMarkup() {
           bestRating: "5",
         },
         reviewBody:
-          "Excellent CFL customs clearance service at Heathrow. Fast, efficient, and cost-effective.",
+          "Excellent courier customs clearance service at Heathrow. Fast, efficient, and cost-effective.",
       },
       {
         "@type": "Review",
@@ -137,10 +137,10 @@ export default function SchemaMarkup() {
     mainEntity: [
       {
         "@type": "Question",
-        name: "What is CFL customs clearance?",
+        name: "What is courier customs clearance?",
         acceptedAnswer: {
           "@type": "Answer",
-          text: "CFL (Courier Facility Limited) customs clearance is specialized customs processing for air courier shipments arriving at Heathrow Airport. We handle the complete customs clearance process for shipments processed through CFL facilities.",
+          text: "Courier customs clearance is specialized customs processing for air courier shipments arriving at Heathrow Airport. We handle the complete customs clearance process for shipments processed at Heathrow.",
         },
       },
       {
@@ -148,7 +148,7 @@ export default function SchemaMarkup() {
         name: "How long does customs clearance take at Heathrow?",
         acceptedAnswer: {
           "@type": "Answer",
-          text: "Our CFL customs clearance services clear shipments in an average of 1 hour, depending on the complexity of the goods and documentation requirements.",
+          text: "Our courier customs clearance services clear shipments in an average of 1 hour, depending on the complexity of the goods and documentation requirements.",
         },
       },
       {
@@ -164,7 +164,7 @@ export default function SchemaMarkup() {
         name: "Do you handle CDS submissions to HMRC?",
         acceptedAnswer: {
           "@type": "Answer",
-          text: "Yes, we prepare and submit all necessary import declarations (CDS) to HMRC with full compliance, ensuring accurate duty and tax calculations for your CFL shipments.",
+          text: "Yes, we prepare and submit all necessary import declarations (CDS) to HMRC with full compliance, ensuring accurate duty and tax calculations for your courier shipments.",
         },
       },
     ],
