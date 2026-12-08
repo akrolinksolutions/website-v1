@@ -115,15 +115,15 @@ const TimelineStep = ({
 const steps = [
   {
     number: "01",
-    title: "CFL Shipment Arrival",
+    title: "Courier Shipment Arrival",
     description:
-      "Your air courier shipment arrives at Heathrow and is processed through CFL facility.",
+      "Your air courier shipment arrives at Heathrow and is processed through Courier Shed.",
   },
   {
     number: "02",
     title: "Documentation Review",
     description:
-      "Our team reviews all shipment documentation and prepares necessary import declarations for CFL processing.",
+      "Our team reviews all shipment documentation and prepares necessary import declarations for Courier processing.",
   },
   {
     number: "03",
@@ -141,7 +141,7 @@ const steps = [
     number: "05",
     title: "UK Border Force Coordination",
     description:
-      "Coordinate with UK Border Force and CFL for expedited customs clearance at Heathrow Airport.",
+      "Coordinate with UK Border Force and Courier Shed for expedited customs clearance at Heathrow Airport.",
   },
   {
     number: "06",
