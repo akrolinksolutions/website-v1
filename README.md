@@ -38,7 +38,7 @@ Akrolink Solutions is a specialized customs clearance company providing expert s
 - **HS Code Classification**: Expert classification for optimal duty rates
 - **Duty Optimization**: Minimize import costs while maintaining compliance
 - **CDS Submissions**: Full HMRC-compliant import declarations
-- **Border Force Coordination**: Direct liaison with UK authorities
+- **Border Force Coordination**: We Co-ordinate on your behalf
 - **Compliance Guidance**: Expert advice on UK customs regulations
 
 ## ✨ Features
@@ -216,7 +216,7 @@ akrolink-solutions/
 
 ### 4. UK Border Force Coordination
 
-- Direct Border Force liaison
+- We Coordinate on your behalf
 - Custom coordination services
 - Quick issue resolution
 
