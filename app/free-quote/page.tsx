@@ -5,7 +5,7 @@ import ContactInfo from "@/components/contact/contact-info"
 
 export const metadata: Metadata = {
   title: "Request Customs Clearance Quote - UK Customs Broker | Akrolink Solutions",
-  description: "Get a free quote for UK customs clearance services at Heathrow CFL. Expert customs broker with duty optimisation and HS code classification for air courier shipments.",
+  description: "Get a free quote for UK customs clearance services at Heathrow. Expert customs broker with duty optimisation and HS code classification for air courier shipments.",
   keywords: [
     "customs clearance quote UK",
     "UK customs broker quote",
@@ -18,14 +18,14 @@ export const metadata: Metadata = {
   ],
   openGraph: {
     title: "Request Customs Clearance Quote - UK Customs Broker | Akrolink Solutions",
-    description: "Get a detailed quote for your UK customs clearance needs at Heathrow CFL with duty optimisation from our expert customs broker.",
+    description: "Get a detailed quote for your UK customs clearance needs at Heathrow with duty optimisation from our expert customs broker.",
     type: "website",
     images: [
       {
         url: "/customs-clearance-logistics-warehouse-heathrow.jpg",
         width: 1200,
         height: 630,
-        alt: "Free Quote for CFL Customs Clearance at Heathrow",
+        alt: "Free Quote for Courier Customs Clearance at Heathrow",
       },
     ],
   },
