@@ -5,7 +5,7 @@ import BenefitsSection from "@/components/services/benefits-section"
 
 export const metadata: Metadata = {
   title: "UK Customs Broker Services - Heathrow Courier Clearance | Akrolink Solutions",
-  description: "Professional UK import clearance service at Heathrow CFL. Expert customs broker for air courier shipments with HS code classification, duty optimisation, CDS declarations, and UK Border Force coordination.",
+  description: "Professional UK import clearance service at Heathrow. Expert customs broker for air courier shipments with HS code classification, duty optimisation, CDS declarations, and UK Border Force coordination.",
   keywords: [
     "customs broker Heathrow",
     "UK import clearance service",
@@ -22,14 +22,14 @@ export const metadata: Metadata = {
   ],
   openGraph: {
     title: "UK Customs Broker Services - Heathrow Courier Clearance | Akrolink Solutions",
-    description: "Professional UK import clearance service at Heathrow CFL. Expert customs broker for air courier shipments with HS code classification and duty optimisation.",
+    description: "Professional UK import clearance service at Heathrow. Expert customs broker for air courier shipments with HS code classification and duty optimisation.",
     type: "website",
     images: [
       {
         url: "/customs-clearance-logistics-warehouse-heathrow.jpg",
         width: 1200,
         height: 630,
-        alt: "CFL Customs Clearance Services at Heathrow Airport",
+        alt: "Courier Customs Clearance Services at Heathrow Airport",
       },
     ],
   },
