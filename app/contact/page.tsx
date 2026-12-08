@@ -6,7 +6,7 @@ import GoogleMap from "@/components/contact/google-map"
 
 export const metadata: Metadata = {
   title: "Contact Us - UK Customs Broker Heathrow | Akrolink Solutions",
-  description: "Contact Akrolink Solutions for professional UK customs broker services at Heathrow CFL. Expert HS code classification, duty optimisation, and UK Border Force clearance services.",
+  description: "Contact Akrolink Solutions for professional UK customs broker services at Heathrow. Expert HS code classification, duty optimisation, and UK Border Force clearance services.",
   keywords: [
     "contact akrolink solutions",
     "customs broker contact Heathrow",
@@ -19,14 +19,14 @@ export const metadata: Metadata = {
   ],
   openGraph: {
     title: "Contact Us - UK Customs Broker Heathrow | Akrolink Solutions",
-    description: "Contact us for professional UK customs broker services for air courier shipments at Heathrow CFL with duty optimisation.",
+    description: "Contact us for professional UK customs broker services for air courier shipments at Heathrow with duty optimisation.",
     type: "website",
     images: [
       {
         url: "/customs-clearance-logistics-warehouse-heathrow.jpg",
         width: 1200,
         height: 630,
-        alt: "Contact Akrolink Solutions for CFL Customs Clearance",
+        alt: "Contact Akrolink Solutions for Courier Customs Clearance",
       },
     ],
   },
