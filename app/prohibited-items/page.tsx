@@ -4,11 +4,11 @@ import ProhibitedItemsClient from "@/components/prohibited/prohibited-items-clie
 export const metadata: Metadata = {
   title: "Prohibited Items - UK Customs Broker | Akrolink Solutions",
   description:
-    "Prohibited items and categories we cannot handle for UK courier shipments at Heathrow CFL, plus compliance notes for air courier customs clearance.",
+    "Prohibited items and categories we cannot handle for UK courier shipments at Heathrow, plus compliance notes for air courier customs clearance.",
   keywords: [
     "prohibited items UK",
     "customs clearance prohibited items",
-    "heathrow CFL restrictions",
+    "heathrow restrictions",
     "courier shipment restrictions UK",
     "UK import restrictions"
   ],
