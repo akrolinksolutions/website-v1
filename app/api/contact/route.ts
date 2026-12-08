@@ -101,7 +101,7 @@ export async function POST(request: Request) {
             }
             ${
               body.estimatedValue
-                ? `<p><strong>CFL Courier Code:</strong> ${body.estimatedValue}</p>`
+                ? `<p><strong>Courier Handler Code:</strong> ${body.estimatedValue}</p>`
                 : ""
             }
             ${
