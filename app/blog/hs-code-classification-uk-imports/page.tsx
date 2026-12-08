@@ -317,7 +317,7 @@ export default function BlogPost() {
               Need Professional HS Code Classification?
             </h3>
             <p className="text-lg text-foreground/80 mb-6">
-              Get expert HS code classification services from our UK customs broker team. We ensure accurate classification, duty optimization, and smooth customs clearance at Heathrow CFL.
+              Get expert HS code classification services from our UK customs broker team. We ensure accurate classification, duty optimization, and smooth customs clearance at Heathrow.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <Link
