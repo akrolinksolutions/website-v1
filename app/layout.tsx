@@ -32,13 +32,13 @@ export const metadata: Metadata = {
     "UK customs broker Heathrow",
     "courier customs clearance UK",
     "air courier customs clearance",
-    "CFL Heathrow customs clearance",
+    "Courier Heathrow customs clearance",
     "import customs agent Heathrow",
     "UK import clearance service",
     "customs declaration Heathrow airport",
     "UK courier import clearance",
     "CDS customs declaration UK",
-    "CFL customs clearance",
+    "Courier customs clearance",
     "Heathrow customs clearance",
     "HS code classification",
     "duty optimization",
@@ -71,7 +71,7 @@ export const metadata: Metadata = {
         url: '/customs-clearance-logistics-warehouse-heathrow.jpg',
         width: 1200,
         height: 630,
-        alt: 'CFL Customs Clearance Services at Heathrow Airport',
+        alt: 'Courier Customs Clearance Services at Heathrow Airport',
       },
       {
         url: '/logoWithBg.png',
@@ -114,7 +114,7 @@ export default function RootLayout({
     "@context": "https://schema.org",
     "@type": "Organization",
     "name": "Akrolink Solutions",
-    "description": "Specialized customs clearance services for air courier shipments at Heathrow Airport through CFL",
+    "description": "Specialized customs clearance services for air courier shipments at Heathrow Airport",
     "url": "https://www.akrolinksolutions.com",
     "logo": "https://www.akrolinksolutions.com/logoWithBg.png",
     "contactPoint": {
@@ -152,8 +152,8 @@ export default function RootLayout({
           "@type": "Offer",
           "itemOffered": {
             "@type": "Service",
-            "name": "CFL Customs Clearance",
-            "description": "Specialized customs clearance for air courier shipments at Heathrow through CFL"
+            "name": "Courier Customs Clearance",
+            "description": "Specialized customs clearance for air courier shipments at Heathrow"
           }
         },
         {
@@ -169,7 +169,7 @@ export default function RootLayout({
           "itemOffered": {
             "@type": "Service",
             "name": "UK Border Force Coordination",
-            "description": "Direct coordination with UK Border Force for seamless clearance"
+            "description": "We coordinate on your behalf with UK Border Force for seamless clearance"
           }
         }
       ]
