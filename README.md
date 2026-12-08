@@ -4,7 +4,7 @@
 
 ![Akrolink Solutions Logo](public/logoWithBg.png)
 
-**Expert CFL Customs Clearance Services at Heathrow Airport**
+**Expert Courier Customs Clearance Services at Heathrow Airport**
 
 [![Next.js](https://img.shields.io/badge/Next.js-15.2.4-black?style=for-the-badge&logo=next.js)](https://nextjs.org/)
 [![React](https://img.shields.io/badge/React-19-blue?style=for-the-badge&logo=react)](https://reactjs.org/)
@@ -30,11 +30,11 @@
 
 ## 🏢 About
 
-Akrolink Solutions is a specialized customs clearance company providing expert services for air courier shipments arriving at Heathrow Airport through CFL (Courier Facility Limited). Our professional website showcases our comprehensive range of customs clearance services, from HS code classification to UK Border Force coordination.
+Akrolink Solutions is a specialized customs clearance company providing expert services for air courier shipments arriving at Heathrow Airport. Our professional website showcases our comprehensive range of customs clearance services, from HS code classification to UK Border Force coordination.
 
 ### 🎯 What We Do
 
-- **CFL Customs Clearance**: Specialized processing for air courier shipments at Heathrow
+- **Courier Customs Clearance**: Specialized processing for air courier shipments at Heathrow
 - **HS Code Classification**: Expert classification for optimal duty rates
 - **Duty Optimization**: Minimize import costs while maintaining compliance
 - **CDS Submissions**: Full HMRC-compliant import declarations
@@ -196,16 +196,16 @@ akrolink-solutions/
 
 ## 🎯 Services Offered
 
-### 1. CFL Customs Clearance Services
+### 1. Courier Customs Clearance Services
 
 - Specialized customs clearance for air courier shipments
 - Priority processing at Heathrow Airport
-- CFL specialist expertise
+- Custom specialist expertise
 
 ### 2. Import Documentation & CDS
 
 - HMRC-compliant import declarations
-- CFL documentation preparation
+- Courier documentation preparation
 - Full regulatory compliance
 
 ### 3. HS Code Classification & Duty Optimization
@@ -217,13 +217,13 @@ akrolink-solutions/
 ### 4. UK Border Force Coordination
 
 - Direct Border Force liaison
-- CFL coordination services
+- Custom coordination services
 - Quick issue resolution
 
 ### 5. Air Courier Shipment Processing
 
 - Courier-specific expertise
-- CFL processing optimization
+- Clearance processing optimization
 - Fast customs clearance
 
 ### 6. Compliance & Duty Guidance
