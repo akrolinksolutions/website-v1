@@ -302,7 +302,7 @@ export default function QuoteForm() {
               htmlFor="estimatedValue"
               className="block text-sm font-medium text-foreground mb-2"
             >
-              CFL Courier Code
+              Courier Shed Code
             </label>
             <input
               type="text"
