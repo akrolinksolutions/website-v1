@@ -4,10 +4,10 @@ import { ArrowRight, FileText } from "lucide-react"
 
 export const metadata: Metadata = {
   title: "Blog - UK Customs Clearance Guides & Insights | Akrolink Solutions",
-  description: "Expert guides and insights on UK customs clearance, CFL Heathrow customs clearance, HS code classification, and UK import clearance services.",
+  description: "Expert guides and insights on UK customs clearance, Heathrow customs clearance, HS code classification, and UK import clearance services.",
   keywords: [
     "UK customs clearance blog",
-    "CFL customs clearance guides",
+    "Courier customs clearance guides",
     "HS code classification tips",
     "UK import duty advice",
     "customs clearance Heathrow guides"
@@ -18,7 +18,7 @@ const blogPosts = [
   {
     slug: "how-to-clear-courier-shipments-heathrow",
     title: "How to Clear Courier Shipments at Heathrow",
-    description: "Complete guide on how to clear courier shipments at Heathrow Airport with CFL customs clearance, CDS declarations, and UK Border Force coordination.",
+    description: "Complete guide on how to clear courier shipments at Heathrow Airport with courier customs clearance, CDS declarations, and UK Border Force coordination.",
     date: "January 15, 2025",
     category: "Guide",
   },
@@ -49,7 +49,7 @@ export default function BlogPage() {
               <span className="text-primary">Blog & Guides</span>
             </h1>
             <p className="text-xl text-foreground/70 max-w-3xl mx-auto">
-              Expert guides and insights on UK customs clearance, HS code classification, and UK import clearance services at Heathrow CFL.
+              Expert guides and insights on UK customs clearance, HS code classification, and UK import clearance services at Heathrow.
             </p>
           </div>
 
