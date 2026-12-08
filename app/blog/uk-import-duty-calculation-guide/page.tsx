@@ -296,7 +296,7 @@ export default function BlogPost() {
               Need Help Calculating Your Import Duty?
             </h3>
             <p className="text-lg text-foreground/80 mb-6">
-              Get accurate import duty calculations and HS code classification advice from our UK customs broker experts. We handle all documentation and customs processing at Heathrow CFL.
+              Get accurate import duty calculations and HS code classification advice from our UK customs broker experts. We handle all documentation and customs processing at Heathrow.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <Link
