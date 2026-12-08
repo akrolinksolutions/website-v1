@@ -17,7 +17,7 @@ export const metadata: Metadata = {
   ],
   openGraph: {
     title: "How to Clear Courier Shipments at Heathrow",
-    description: "Complete guide on how to clear courier shipments at Heathrow Airport with Courier customs clearance and CDS declarations.",
+    description: "Complete guide on how to clear courier shipments at Heathrow Airport with courier customs clearance and CDS declarations.",
     type: "article",
   },
 }
